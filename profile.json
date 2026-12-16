@@ -1,0 +1,27 @@
+{
+  "username": "Sumeet7170",
+  "name": "Sumeet Tiwari",
+  "accent": "#d7ff3c",
+  "roles": ["AI/ML Engineer", "Generative & Agentic AI", "Data Scientist"],
+  "chips": ["@Sumeet7170", "Data Scientist @ MRX"],
+  "headlines": [
+    "I build RAG pipelines & multi-agent AI systems.",
+    "Featured: AgentFLow-AI, TASKIRA-AI, AI-Travel-Agent-.",
+    "Data Scientist @ MRX Digital Tech · B.Tech CSE (AI)."
+  ],
+  "about": "AI/ML Engineer and Data Scientist at MRX Digital Tech, pursuing a B.Tech in CSE (AI) at Parul University. I build multi-agent RAG systems, LLM workflows, and predictive ML pipelines focused on retrieval quality, grounded responses, and low latency.",
+  "now": "shipping AgentFLow-AI, TASKIRA-AI, and AI-Travel-Agent-.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/sumeettiwari22", "url": "https://www.linkedin.com/in/sumeettiwari22"},
+    {"kind": "github", "label": "GitHub", "handle": "@Sumeet7170", "url": "https://github.com/Sumeet7170"},
+    {"kind": "website", "label": "LeetCode", "handle": "u/sumeet22 (400+)", "url": "https://leetcode.com/u/sumeet22"}
+  ],
+  "work_subtitle": "featured AI & software projects",
+  "projects": [
+    {"repo": "AgentFLow-AI", "description": "Multi-agent RAG system optimizing retrieval accuracy, grounding, and low latency.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "TASKIRA-AI", "description": "AI-powered Jira automation with ReAct agents and Azure AI Search RAG.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "AI-Travel-Agent-", "description": "Agentic travel planner generating personalized itineraries, routes, and stays.", "language": "HTML", "language_color": "#e34c26"},
+    {"repo": "Warehouse-Management-System", "description": "JavaScript web app for tracking inventory, stock levels, and warehouse ops.", "language": "JavaScript", "language_color": "#f1e05a"}
+  ],
+  "tools": ["py", "pytorch", "tensorflow", "sklearn", "fastapi", "flask", "postgres", "mysql", "azure", "js", "java", "git"]
+}
